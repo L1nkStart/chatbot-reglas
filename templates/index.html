@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot Flask</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+    <div class="chat-container">
+        <div class="chat-header">
+            🤖 Chatbot Flask
+        </div>
+
+        <div class="chat-messages" id="chatMessages">
+            <div class="welcome-message">
+                ¡Hola! Soy tu chatbot. Escribe "hola" para comenzar a chatear.
+            </div>
+        </div>
+
+        <div class="typing-indicator" id="typingIndicator">
+            El bot está escribiendo...
+        </div>
+
+        <div class="chat-input-container">
+            <input type="text" class="chat-input" id="messageInput" placeholder="Escribe tu mensaje aquí..."
+                maxlength="500">
+            <button class="send-button" id="sendButton" onclick="sendMessage()">
+                ➤
+            </button>
+        </div>
+    </div>
+
+    <!--  -->
+    <script type="text/javascript" src="/static/js/script.js"></script>
+
+</body>
+
+</html>
